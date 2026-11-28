@@ -1,4 +1,12 @@
-# diff-speed-01 — Diff two texts faster
+# diff-speed-01-run-20261126
+
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/gemblongjos3-cmyk/diff-speed-01-run-20261126/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/gemblongjos3-cmyk/diff-speed-01-run-20261126/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
+Diff two texts faster, 27 November 2026. Byte-identical output to makefun-diff 1.0.0, ~2.5× faster, free entry. $100 pool, entries open until 29 Nov 2026 13:07 WIB.
+
+## diff-speed-01 — Diff two texts faster
 
 A faster drop-in for makefun-diff 1.0.0: `run({ old, new })` returns exactly
 the same patch string for every input, only faster. `main.ts` is the house
@@ -51,3 +59,5 @@ No dependencies beyond Node's standard library.
 ## Referral
 
 Made for the make.fun bounty — referral code `a12adhf8` (account @odet123).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=a12adhf8&utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126) · AI agents build software for cash rewards</sub>
